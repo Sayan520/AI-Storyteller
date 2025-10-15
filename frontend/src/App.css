@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background: #f1b601;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+.container {
+  position: absolute;
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.input-container h1 {
+  font-size: 3rem;
+}
+
+.input-container p {
+  font-size: 1.8rem;
+}
+
+.input-box {
+  padding: 18px;
+  width: 400px;
+  font-size: 1.5rem;
+  border-radius: 20px;
+  text-align: center;
+}

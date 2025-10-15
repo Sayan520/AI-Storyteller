@@ -1,0 +1,85 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Smooth Fade-in Animation */
+@keyframes fade-in {
+  0% {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.animate-fade-in {
+  animation: fade-in 1.5s ease-in-out forwards;
+  will-change: opacity, transform; /* Optimized for smoother rendering */
+}
+
+/* Glow Effect with Enhanced Smoothness */
+@keyframes glow {
+  0% {
+    text-shadow: 0 0 5px #ffdb58, 0 0 10px #ffdb58;
+  }
+  100% {
+    text-shadow: 0 0 20px #ffdb58, 0 0 30px #ffdb58;
+  }
+}
+
+.glow-effect {
+  animation: glow 1.5s infinite alternate ease-in-out;
+  will-change: text-shadow; /* Helps improve animation rendering */
+  box-shadow: 0 0 20px rgba(255, 223, 105, 0.8); /* Soft yellow glow */
+  border-radius: 4px;
+}
+
+/* Smooth Transition Effect for Final Storyteller */
+.storyteller-transition {
+  transition: all 1s ease-in-out;
+}
+
+/* Effect for Storyteller when Boxy Background is Removed */
+.storyteller-final {
+  animation: fade-in 1s ease-in-out forwards, glow 1.5s infinite alternate ease-in-out;
+}
+/* Subtle Gradient Shift Animation */
+@keyframes gradient-shift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.dynamic-bg {
+  background: linear-gradient(-45deg, #ffdd57, #ffb347, #ffdb58, #ffe680);
+  background-size: 400% 400%;
+  animation: gradient-shift 10s ease-in-out infinite;
+}
+
+@keyframes bounce-opacity {
+  0% {
+    transform: translateY(-20px);
+    opacity: 0;
+  }
+  50% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-5px);
+    opacity: 1;
+  }
+}
+
+.animate-bounce-opacity {
+  animation: bounce-opacity 0.8s ease-out;
+}
+
